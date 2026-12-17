@@ -25,10 +25,6 @@ export function HeroIllustration() {
                     <Sparkles />
                 </g>
             </svg>
-            <figcaption className="flex justify-between gap-4 border-t border-line pt-2.5 font-mono text-xs text-muted">
-                <span>fig. 01 — code, coffee &amp; a roll of the dice</span>
-                <span className="hidden sm:inline">2021 → now</span>
-            </figcaption>
         </figure>
     );
 }
@@ -36,10 +32,34 @@ export function HeroIllustration() {
 function AgentNetwork() {
     return (
         <g>
-            <line className="animate-dash stroke-muted [stroke-dasharray:4_6] motion-reduce:animate-none" x1="70" y1="90" x2="130" y2="58" />
-            <line className="animate-dash stroke-muted [stroke-dasharray:4_6] motion-reduce:animate-none" x1="130" y1="58" x2="152" y2="116" />
-            <line className="animate-dash stroke-muted [stroke-dasharray:4_6] motion-reduce:animate-none" x1="70" y1="90" x2="152" y2="116" />
-            <line className="animate-dash stroke-accent [stroke-dasharray:4_6] motion-reduce:animate-none" x1="152" y1="116" x2="168" y2="150" />
+            <line
+                className="animate-dash stroke-muted [stroke-dasharray:4_6] motion-reduce:animate-none"
+                x1="70"
+                y1="90"
+                x2="130"
+                y2="58"
+            />
+            <line
+                className="animate-dash stroke-muted [stroke-dasharray:4_6] motion-reduce:animate-none"
+                x1="130"
+                y1="58"
+                x2="152"
+                y2="116"
+            />
+            <line
+                className="animate-dash stroke-muted [stroke-dasharray:4_6] motion-reduce:animate-none"
+                x1="70"
+                y1="90"
+                x2="152"
+                y2="116"
+            />
+            <line
+                className="animate-dash stroke-accent [stroke-dasharray:4_6] motion-reduce:animate-none"
+                x1="152"
+                y1="116"
+                x2="168"
+                y2="150"
+            />
             <circle cx="70" cy="90" r="8" className="fill-paper" />
             <circle cx="130" cy="58" r="6" className="fill-paper" />
             <circle cx="152" cy="116" r="7" className="fill-accent stroke-accent" />
@@ -60,12 +80,26 @@ function Laptop() {
                 <line x1="160" y1="210" x2="200" y2="210" opacity={0.28} />
                 <line x1="214" y1="210" x2="300" y2="210" />
                 <line x1="174" y1="232" x2="262" y2="232" opacity={0.28} />
-                <line x1="174" y1="254" x2="214" y2="254" className="stroke-accent" opacity={0.55} />
+                <line
+                    x1="174"
+                    y1="254"
+                    x2="214"
+                    y2="254"
+                    className="stroke-accent"
+                    opacity={0.55}
+                />
                 <line x1="228" y1="254" x2="340" y2="254" opacity={0.28} />
                 <line x1="160" y1="276" x2="246" y2="276" opacity={0.28} />
             </g>
             <path d="M144 292 L150 298 L144 304" />
-            <rect className="animate-blink fill-accent motion-reduce:animate-none" x="158" y="291" width="9" height="14" stroke="none" />
+            <rect
+                className="animate-blink fill-accent motion-reduce:animate-none"
+                x="158"
+                y="291"
+                width="9"
+                height="14"
+                stroke="none"
+            />
         </g>
     );
 }
@@ -90,12 +124,22 @@ function Coffee() {
     return (
         <g>
             <g className="animate-steam [transform-box:fill-box] motion-reduce:animate-none">
-                <text x="430" y="284" stroke="none" className="fill-accent font-serif text-[30px] italic">
+                <text
+                    x="430"
+                    y="284"
+                    stroke="none"
+                    className="fill-accent font-serif text-[30px] italic"
+                >
                     {"{"}
                 </text>
             </g>
             <g className="animate-steam [transform-box:fill-box] [animation-delay:1.6s] motion-reduce:animate-none">
-                <text x="450" y="272" stroke="none" className="fill-accent font-serif text-[30px] italic">
+                <text
+                    x="450"
+                    y="272"
+                    stroke="none"
+                    className="fill-accent font-serif text-[30px] italic"
+                >
                     {"}"}
                 </text>
             </g>
@@ -155,7 +199,14 @@ function Desk() {
 function StatusPill() {
     return (
         <g className="animate-bob [transform-box:fill-box] origin-center motion-reduce:animate-none">
-            <rect x="22" y="262" width="66" height="26" rx="13" className="fill-paper stroke-accent" />
+            <rect
+                x="22"
+                y="262"
+                width="66"
+                height="26"
+                rx="13"
+                className="fill-paper stroke-accent"
+            />
             <text
                 x="55"
                 y="279"
