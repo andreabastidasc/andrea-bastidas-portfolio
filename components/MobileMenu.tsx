@@ -40,7 +40,9 @@ export function MobileMenu() {
                 aria-label="Main"
                 inert={!open}
                 className={`absolute inset-x-0 top-full z-50 border-b border-line bg-paper transition-[opacity,translate,visibility] duration-300 ease-out motion-reduce:transition-none ${
-                    open ? "visible translate-y-0 opacity-100" : "invisible -translate-y-3 opacity-0"
+                    open
+                        ? "visible translate-y-0 opacity-100"
+                        : "invisible -translate-y-3 opacity-0"
                 }`}
             >
                 <ul className="page-container flex flex-col py-4">
