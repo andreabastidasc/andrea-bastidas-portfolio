@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { site } from "@/data/site";
-import { Clock } from "./Clock";
 import { CurrentYear } from "./CurrentYear";
 
 export function Footer() {
