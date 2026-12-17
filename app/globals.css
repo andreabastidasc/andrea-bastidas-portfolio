@@ -45,6 +45,16 @@
     --animate-twinkle: twinkle 2.6s ease-in-out infinite;
     --animate-bob: bob 4s ease-in-out infinite;
     --animate-roll: roll 4.6s ease-in-out infinite;
+    --animate-ticker: ticker 38s linear infinite;
+
+    @keyframes ticker {
+        from {
+            transform: translateX(0);
+        }
+        to {
+            transform: translateX(-50%);
+        }
+    }
 
     @keyframes spin-in {
         from {
@@ -131,20 +141,14 @@
     }
 }
 
-@utility page-container {
-    margin-inline: auto;
-    width: 100%;
-    max-width: 1240px;
-    padding-inline: 1.25rem;
-
-    @media (width >= 40rem) {
-        padding-inline: 2rem;
-    }
-}
-
 ::selection {
     background: var(--accent);
     color: var(--paper);
+}
+
+html,
+body {
+    overflow-x: clip;
 }
 
 html {
@@ -158,6 +162,17 @@ body {
 }
 
 @layer components {
+    .page-container {
+        margin-inline: auto;
+        width: 100%;
+        max-width: 1240px;
+        padding-inline: 1rem;
+
+        @media (width >= 40rem) {
+            padding-inline: 2rem;
+        }
+    }
+
     .link-underline {
         background-image: linear-gradient(currentColor, currentColor);
         background-size: 0% 1px;
