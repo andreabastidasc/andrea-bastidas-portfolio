@@ -9,11 +9,11 @@ export const projects: Project[] = [
         title: "AI features for an agtech platform that helps farmers save water",
         summary:
             "Kilimo is an agtech company focused on water savings, helping farmers irrigate more efficiently with data. I designed and integrated multi-agent LLM features and automations that expanded what the platform offers and helped the team ship faster.",
-        lead: "Bringing LLMs and multi-agent systems into a production SaaS — so the platform can do more and the team can ship faster.",
-        stack: ["Azure OpenAI", "LangChain", "FastAPI", "Next.js"],
+        lead: "Bringing LLMs and multi-agent systems into a production SaaS, so the platform can do more and the team can ship faster.",
+        stack: ["Azure OpenAI", "LangChain", "FastAPI", "React", "Next.js", "Angular"],
         meta: [
             { label: "Role", value: "Ssr Full-Stack Developer" },
-            { label: "Timeline", value: "2023 — Present" },
+            { label: "Timeline", value: "2023 → Present" },
             { label: "Team", value: "Cross-functional, with design and business · [team size]" },
             {
                 label: "Stack",
@@ -21,8 +21,8 @@ export const projects: Project[] = [
             },
         ],
         screenshots: [
-            { label: "[Screenshot — main platform view]" },
-            { label: "[Screenshot — AI feature or mobile app]" },
+            { label: "[Screenshot: main platform view]" },
+            { label: "[Screenshot: AI feature or mobile app]" },
         ],
         context:
             "Kilimo is an agtech company focused on water savings: it helps farmers irrigate more efficiently using data. Its SaaS platform reaches users on web and mobile, backed by Python services running in production on AWS and Azure.",
@@ -71,12 +71,12 @@ export const projects: Project[] = [
         years: "2022 → 2023",
         title: "Modernizing e-commerce used across Latin America",
         summary:
-            "Led the move from Knockout.js to React, making storefronts in several countries easier to maintain and evolve — while keeping clients and stakeholders aligned on the roadmap.",
+            "Led the move from Knockout.js to React, making storefronts in several countries easier to maintain and evolve, while keeping clients and stakeholders aligned on the roadmap.",
         lead: "Moving storefront features from Knockout.js to React, so platforms in several countries are easier to maintain and keep evolving.",
         stack: ["React", "Knockout.js", "E-commerce"],
         meta: [
             { label: "Role", value: "Frontend Developer" },
-            { label: "Timeline", value: "2022 — 2023" },
+            { label: "Timeline", value: "2022 → 2023" },
             {
                 label: "Team",
                 value: "Remote, multicultural teams across Brazil and LATAM · [team size]",
@@ -84,8 +84,8 @@ export const projects: Project[] = [
             { label: "Stack", value: "React, Knockout.js, JavaScript, e-commerce platforms" },
         ],
         screenshots: [
-            { label: "[Screenshot — storefront before / after, or a public page]" },
-            { label: "[Screenshot — migrated component]" },
+            { label: "[Screenshot: storefront before / after, or a public page]" },
+            { label: "[Screenshot: migrated component]" },
         ],
         context:
             "Oracle’s e-commerce platforms power online stores for clients in multiple Latin American countries. Much of the frontend was built on Knockout.js, which made long-term maintenance and new features harder.",
@@ -142,11 +142,11 @@ export const projects: Project[] = [
         title: "Faster time-to-market for startup MVPs",
         summary:
             "Helped clients in hospitality, healthcare and e-commerce go from idea to validated product, joining functional definition, quick user validation and continuous delivery.",
-        lead: "Helping clients in hospitality, healthcare and e-commerce go from idea to a validated product — quickly.",
+        lead: "Helping clients in hospitality, healthcare and e-commerce go quickly from idea to a validated product.",
         stack: ["Next.js", "React Native", "Drupal", "WordPress"],
         meta: [
             { label: "Role", value: "Frontend Developer" },
-            { label: "Timeline", value: "2021 — 2022" },
+            { label: "Timeline", value: "2021 → 2022" },
             {
                 label: "Team",
                 value: "Small agile teams, working closely with clients · [team size]",
@@ -154,8 +154,8 @@ export const projects: Project[] = [
             { label: "Stack", value: "React, Next.js, React Native, Drupal, WordPress" },
         ],
         screenshots: [
-            { label: "[Screenshot — a client site or MVP you can show publicly]" },
-            { label: "[Screenshot — mobile view]" },
+            { label: "[Screenshot: a client site or MVP you can show publicly]" },
+            { label: "[Screenshot: mobile view]" },
         ],
         context:
             "Bowery Creative builds digital products for brands and startups. Each client had different business needs, from hospitality and healthcare to e-commerce, and many needed to launch and validate new ideas fast.",

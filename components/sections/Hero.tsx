@@ -4,13 +4,13 @@ import { HeroIllustration } from "../HeroIllustration";
 
 export function Hero() {
     return (
-        <section className="page-container flex flex-col items-center gap-12 pt-12 pb-14 sm:pt-18 lg:flex-row">
+        <section className="page-container flex flex-col items-center gap-10 pt-8 pb-10 sm:gap-12 sm:pt-18 sm:pb-14 lg:flex-row">
             <div className="flex min-w-0 flex-col gap-6 sm:gap-7 lg:flex-[1_1_520px]">
                 <p className="font-mono text-[13px] tracking-[0.04em] text-muted">
-                    (01) — FULLSTACK DEVELOPER
+                    (01) FULLSTACK DEVELOPER
                 </p>
                 <h1 className="font-serif text-[clamp(40px,6.4vw,92px)] leading-[0.98] tracking-[-0.025em]">
-                    I build software <em className="text-accent">end to end</em> — and make sure it
+                    I build software <em className="text-accent">end to end</em> and make sure it
                     moves the business forward.
                 </h1>
                 <p className="max-w-[540px] text-base text-muted sm:text-lg">

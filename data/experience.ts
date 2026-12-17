@@ -2,18 +2,18 @@ import type { Job } from "@/types/content";
 
 export const jobs: Job[] = [
     {
-        years: "2023 — Present",
+        years: "2023 → Present",
         company: "Kilimo",
         role: "Ssr Full-Stack Developer",
         about: "Agtech · water-saving irrigation SaaS",
         points: [
-            "Ship end-to-end features across web, mobile and backend that keep a production SaaS stable and ready to scale.",
+            "Ship end-to-end features across web (React, Next.js, Angular), mobile (React Native) and backend (Django, FastAPI) that keep a production SaaS stable and ready to scale.",
             "Bring AI into the product: multi-agent LLM solutions and automations that add new capabilities and shorten delivery times.",
             "Raise engineering quality with cloud-native architecture, CI/CD and testing, and help shape the roadmap with design and business.",
         ],
     },
     {
-        years: "2022 — 2023",
+        years: "2022 → 2023",
         company: "Oracle",
         role: "Frontend Developer",
         about: "E-commerce platforms · LATAM",
@@ -24,7 +24,7 @@ export const jobs: Job[] = [
         ],
     },
     {
-        years: "2021 — 2022",
+        years: "2021 → 2022",
         company: "Bowery Creative",
         role: "Frontend Developer",
         about: "Digital studio · startups & brands",
