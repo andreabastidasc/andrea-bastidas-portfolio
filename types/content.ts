@@ -15,6 +15,17 @@ export type Impact = {
     detail: string;
 };
 
+export type ProductVisual = "intake" | "irrigation" | "mobile" | "impact";
+
+export type Product = {
+    kicker: string;
+    name: string;
+    title: string;
+    description: string;
+    business: string;
+    visual: ProductVisual;
+};
+
 export type Project = {
     slug: string;
     index: string;
@@ -25,10 +36,12 @@ export type Project = {
     lead: string;
     stack: string[];
     meta: { label: string; value: string }[];
-    screenshots: [Screenshot, Screenshot];
+    screenshots?: [Screenshot, Screenshot];
     context: string;
-    challenge: string;
-    contributions: string[];
+    challenge?: string;
+    role?: string[];
+    products?: Product[];
+    contributions?: string[];
     flow: FlowStep[];
     impact: Impact[];
 };

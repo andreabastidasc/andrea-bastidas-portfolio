@@ -6,61 +6,96 @@ export const projects: Project[] = [
         index: "01",
         company: "Kilimo",
         years: "2023 → now",
-        title: "AI features for an agtech platform that helps farmers save water",
+        title: "Helping farmers grow more with less water, and giving it back to the basins",
         summary:
-            "Kilimo is an agtech company focused on water savings, helping farmers irrigate more efficiently with data. I designed and integrated multi-agent LLM features and automations that expanded what the platform offers and helped the team ship faster.",
-        lead: "Bringing LLMs and multi-agent systems into a production SaaS, so the platform can do more and the team can ship faster.",
+            "Kilimo helps farmers irrigate with data, so they use less water and the water saved goes back to the basins. I'm the frontend reference in a small team, I take part in product decisions, and I build across web, mobile, backend and AI agents.",
+        lead: "Kilimo turns satellite imagery, weather data and field records into irrigation decisions. I help decide what we build and then build it, from the AI agent that reads farmers' documents to the app they use in the field.",
         stack: ["Azure OpenAI", "LangChain", "FastAPI", "React", "Next.js", "Angular"],
         meta: [
-            { label: "Role", value: "Ssr Full-Stack Developer" },
+            { label: "Role", value: "Full-Stack Developer · Frontend Lead" },
             { label: "Timeline", value: "2023 → Present" },
-            { label: "Team", value: "Cross-functional, with design and business · [team size]" },
+            { label: "Team", value: "Small product team, close to agronomy and business" },
             {
                 label: "Stack",
                 value: "React, Next.js, Angular, React Native, Django, FastAPI, Azure OpenAI, LangChain, AWS, Azure",
             },
         ],
-        screenshots: [
-            { label: "[Screenshot: main platform view]" },
-            { label: "[Screenshot: AI feature or mobile app]" },
-        ],
         context:
-            "Kilimo is an agtech company focused on water savings: it helps farmers irrigate more efficiently using data. Its SaaS platform reaches users on web and mobile, backed by Python services running in production on AWS and Azure.",
-        challenge:
-            "[Describe the specific problem in 2–3 sentences: who the users were, what was missing or slow, and why it mattered for the business.]",
-        contributions: [
-            "Built end-to-end features across web and mobile (React, Next.js, Angular, React Native) and backend services in Django and FastAPI.",
-            "Designed and integrated AI-powered solutions with multi-agent architectures using Azure OpenAI and LangChain.",
-            "Created automations that expanded the platform’s capabilities and freed up the team’s time.",
-            "Improved quality and efficiency with cloud-native architecture, Docker, CI/CD pipelines and unit/E2E testing.",
-            "Worked with design and business on functional definition, roadmap planning and continuous-improvement initiatives.",
+            "Kilimo is an agtech company built around smart irrigation. Its software tells farmers when and how much to irrigate, so they save water without putting the crop at risk. The water saved is measured as volumetric water benefits and returned to the basins, which makes the impact something you can track project by project.",
+        role: [
+            "Frontend reference for the company: I set the direction for our web and mobile interfaces and how we build them.",
+            "Part of the product decisions: I join product meetings, shape scope with design and business, and set deadlines with a small team.",
+            "Full-stack when the product needs it: React, Next.js, Angular and React Native on the front, Django and FastAPI on the back, AWS and Azure to ship.",
+            "AI agents in production: I build multi-agent features with Azure OpenAI and LangChain, and traveled to Uruguay to work with Microsoft on AI agent hackathons.",
+        ],
+        products: [
+            {
+                kicker: "AI agent",
+                name: "Intake",
+                title: "Any irrigation record, turned into structured data",
+                description:
+                    "Farmers send their irrigation history however they have it: handwritten notes, PDFs, photos or spreadsheets. An AI agent reads each file and returns a structured JSON that fills the form in the web app. The team reviews the result and records the criteria behind every change, so each number can be traced.",
+                business:
+                    "Onboarding a farm no longer depends on someone typing records by hand, and every decision is documented.",
+                visual: "intake",
+            },
+            {
+                kicker: "Web platform",
+                name: "Irrigation",
+                title: "Irrigation recommendations backed by data",
+                description:
+                    "The platform combines satellite imagery, data collected by web scrapers and records loaded by clients to estimate the useful water in each sector. Half-moon gauges show at a glance which sectors are inside the safe zone, and the platform recommends how long to irrigate in the next days.",
+                business:
+                    "Farmers know when and how much to irrigate, which saves water without risking the harvest.",
+                visual: "irrigation",
+            },
+            {
+                kicker: "Mobile app",
+                name: "Kilimo app",
+                title: "The same platform, built for the field",
+                description:
+                    "The mobile app shares the platform's data and logic, with an interface designed for phones and offline support, so farmers can check their sectors and log irrigation and rainfall where there's no signal. It's public on Google Play.",
+                business:
+                    "Records are captured in the field when they happen, which makes every recommendation more accurate.",
+                visual: "mobile",
+            },
+            {
+                kicker: "Impact tracking",
+                name: "M&M",
+                title: "Measuring the water we give back",
+                description:
+                    "An internal tool, also used by some corporate clients, that tracks the volumetric water benefits of each project against its target, period by period. It shows data reliability, what's missing and which reports are due next.",
+                business:
+                    "It turns field data into proof of impact for clients, and helps the team deliver reports on time.",
+                visual: "impact",
+            },
         ],
         flow: [
             {
-                kicker: "Clients",
-                title: "Web & mobile",
-                detail: "React · Next.js · Angular · React Native",
+                kicker: "Inputs",
+                title: "Field data",
+                detail: "Satellite imagery · Web scrapers · Client records",
             },
-            { kicker: "Services", title: "APIs", detail: "Django · FastAPI" },
-            { kicker: "AI layer", title: "Multi-agent system", detail: "LangChain · Azure OpenAI" },
+            { kicker: "AI layer", title: "Agents", detail: "LangChain · Azure OpenAI" },
+            { kicker: "Services", title: "APIs", detail: "Django · FastAPI · AWS · Azure" },
             {
-                kicker: "Platform",
-                title: "Cloud & delivery",
-                detail: "AWS · Azure · Docker · CI/CD",
+                kicker: "Products",
+                title: "Web, mobile, M&M",
+                detail: "React · Next.js · Angular · React Native",
             },
         ],
         impact: [
             {
-                headline: "New capabilities",
-                detail: "AI features and automations expanded what the platform offers.",
+                headline: "Faster onboarding",
+                detail: "The Intake agent replaces manual data entry from documents in any format.",
             },
             {
-                headline: "Faster delivery",
-                detail: "Automations helped the team speed up delivery timelines.",
+                headline: "Decisions in the field",
+                detail: "Irrigation recommendations per sector, on the web and in an offline-ready app.",
             },
             {
-                headline: "[Your metric]",
-                detail: "[e.g. time saved, adoption of the AI feature, users reached]",
+                headline: "Measurable impact",
+                detail: "Volumetric water benefits tracked per project and period.",
             },
         ],
     },

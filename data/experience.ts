@@ -4,7 +4,7 @@ export const jobs: Job[] = [
     {
         years: "2023 → Present",
         company: "Kilimo",
-        role: "Ssr Full-Stack Developer",
+        role: "Full-Stack Developer · Frontend Lead",
         about: "Agtech · water-saving irrigation SaaS",
         points: [
             "Ship end-to-end features across web (React, Next.js, Angular), mobile (React Native) and backend (Django, FastAPI) that keep a production SaaS stable and ready to scale.",
