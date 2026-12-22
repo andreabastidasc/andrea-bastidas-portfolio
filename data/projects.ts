@@ -6,7 +6,7 @@ export const projects: Project[] = [
         index: "01",
         company: "Kilimo",
         years: "2023 → now",
-        title: "Helping farmers grow more with less water, and giving it back to the basins",
+        title: "AI agents for water-smart farming",
         summary:
             "Kilimo helps farmers irrigate with data, so they use less water and the water saved goes back to the basins. I'm the frontend reference in a small team, I take part in product decisions, and I build across web, mobile, backend and AI agents.",
         lead: "Kilimo turns satellite imagery, weather data and field records into irrigation decisions. I help decide what we build and then build it, from the AI agent that reads farmers' documents to the app they use in the field.",
