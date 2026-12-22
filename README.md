@@ -6,7 +6,7 @@ I'm a **Fullstack Developer** based in Buenos Aires, Argentina, with 5+ years bu
 AI-powered products. I enjoy owning features end to end: shaping the idea with design and business,
 building the interface and the services behind it, and making sure it reaches users reliably.
 
-**🌐 Live site:** [coming soon] · **💼 LinkedIn:** [your-linkedin-url] · **✉️ Email:** [andrea.bcolina@gmail.com](mailto:andrea.bcolina@gmail.com)
+**🌐 Live site:** [coming soon] · **💼 LinkedIn:** https://www.linkedin.com/in/andreabastidasc/ · **✉️ Email:** [andrea.bcolina@gmail.com](mailto:andrea.bcolina@gmail.com)
 
 ---
 
