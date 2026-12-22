@@ -104,68 +104,92 @@ export const projects: Project[] = [
         index: "02",
         company: "Oracle",
         years: "2022 → 2023",
-        title: "Modernizing e-commerce used across Latin America",
+        title: "Modernizing e-commerce across Latin America",
         summary:
-            "Led the move from Knockout.js to React, making storefronts in several countries easier to maintain and evolve, while keeping clients and stakeholders aligned on the roadmap.",
-        lead: "Moving storefront features from Knockout.js to React, so platforms in several countries are easier to maintain and keep evolving.",
-        stack: ["React", "Knockout.js", "E-commerce"],
+            "Helped retailers across Latin America move their online stores to a modern React frontend without stopping sales, including payments and live order tracking.",
+        lead: "Retailers across Latin America, in countries like Brazil, Chile and Nicaragua, ran their online stores on Oracle Commerce. I led the move of their frontends to React across the whole shopping experience, up to payments, and worked with each client every week.",
+        stack: ["React", "Knockout.js", "Oracle Commerce"],
         meta: [
             { label: "Role", value: "Frontend Developer" },
             { label: "Timeline", value: "2022 → 2023" },
             {
-                label: "Team",
-                value: "Remote, multicultural teams across Brazil and LATAM · [team size]",
+                label: "Industries",
+                value: "Retail, fashion, pharmacy and hardware, across Latin America",
             },
-            { label: "Stack", value: "React, Knockout.js, JavaScript, e-commerce platforms" },
-        ],
-        screenshots: [
-            { label: "[Screenshot: storefront before / after, or a public page]" },
-            { label: "[Screenshot: migrated component]" },
+            {
+                label: "Stack",
+                value: "React, Knockout.js, Oracle Commerce Storefront, JSON configuration",
+            },
         ],
         context:
-            "Oracle’s e-commerce platforms power online stores for clients in multiple Latin American countries. Much of the frontend was built on Knockout.js, which made long-term maintenance and new features harder.",
-        challenge:
-            "[Describe the problem in 2–3 sentences: what made the legacy frontend costly, what the client needed, and how the migration had to happen without disrupting live stores.]",
-        contributions: [
-            "Led the migration of components and features from Knockout.js to React.",
-            "Worked directly with clients and stakeholders to coordinate roadmap and functional definitions.",
-            "Kept technical and business goals aligned across remote teams in Brazil and LATAM.",
-            "Took part in estimation, planning and delivery so releases stayed predictable and high quality.",
+            "For retailers in fashion, pharmacy, hardware and more, the online store is a core sales channel. Theirs ran on Oracle Commerce with a Knockout.js frontend, an aging stack that made every change slow and expensive. They needed a storefront that could keep up with what customers expect today, and they couldn't afford to stop selling while getting there.",
+        role: [
+            "Delivered the complete shopping experience in React, so each retailer moved to a modern storefront without pausing sales.",
+            "Brought a delivery-app experience to every store, with integrated payments and live order tracking that let customers pay and follow their order without leaving the site.",
+            "Gave clients control over their own operations by shaping the Storefront's back-office forms around their processes, so everyday changes no longer depended on developers.",
+            "Kept business and engineering aligned through weekly reviews with each client, turning feedback into clear priorities and predictable releases.",
         ],
-        flow: [
+        products: [
             {
-                kicker: "Before",
-                title: "Knockout.js features",
-                detail: "Legacy storefront components",
+                kicker: "Checkout",
+                name: "Payments & live tracking",
+                title: "From cart to doorstep, in one flow",
+                description:
+                    "In online retail, what happens after the payment matters as much as the purchase. Across all the stores, the React checkout integrated the payment gateway and added live tracking, so customers could watch their courier on the map until the order arrived.",
+                business:
+                    "Customers get the experience they expect from delivery apps, and the store keeps them engaged after the purchase.",
+                visual: "tracking",
             },
             {
+                kicker: "Back office",
+                name: "Configurable forms",
+                title: "A storefront that doubles as a back office",
+                description:
+                    "Oracle Commerce generates its admin forms from configuration. Designing those schemas around how each client works turned the storefront into the tool their teams use to manage products and data.",
+                business:
+                    "Clients run their day-to-day operations themselves, without waiting for a new release.",
+                visual: "config",
+            },
+            {
+                kicker: "Storefront",
+                name: "React migration",
+                title: "The whole storefront, rebuilt in React",
+                description:
+                    "The migration moved feature by feature, so the stores never stopped selling. Each release replaced part of the legacy code with React components that are easier to test, reuse and evolve.",
+                business:
+                    "A modern frontend lowers the cost of every change, so new features reach customers sooner.",
+            },
+        ],
+        flow: [
+            { kicker: "Before", title: "Knockout.js", detail: "Legacy storefront, slow to change" },
+            {
                 kicker: "Plan",
-                title: "Roadmap with clients",
-                detail: "Scope and priorities agreed with stakeholders",
+                title: "Weekly with clients",
+                detail: "Progress, scope and priorities",
             },
             {
                 kicker: "Build",
-                title: "React components",
-                detail: "Rebuilt features, ready to evolve",
+                title: "React + configuration",
+                detail: "Storefront components and back-office forms",
             },
             {
                 kicker: "Ship",
-                title: "Multi-country release",
-                detail: "Live across LATAM storefronts",
+                title: "Across Latin America",
+                detail: "Brazil · Chile · Nicaragua and more",
             },
         ],
         impact: [
             {
-                headline: "Easier to maintain",
-                detail: "A modern React frontend that is simpler to evolve long term.",
+                headline: "Modern stores, no downtime",
+                detail: "Retailers across Latin America moved to React while their stores kept selling.",
             },
             {
-                headline: "Predictable releases",
-                detail: "Agile planning kept delivery on track across distributed teams.",
+                headline: "A complete purchase flow",
+                detail: "Integrated payments and live order tracking in every store.",
             },
             {
-                headline: "[Your metric]",
-                detail: "[e.g. components migrated, countries or stores reached]",
+                headline: "Autonomous clients",
+                detail: "Back-office forms that let each team manage its own data.",
             },
         ],
     },
