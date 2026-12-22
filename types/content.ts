@@ -15,7 +15,7 @@ export type Impact = {
     detail: string;
 };
 
-export type ProductVisual = "intake" | "irrigation" | "mobile" | "impact";
+export type ProductVisual = "intake" | "irrigation" | "mobile" | "impact" | "tracking" | "config";
 
 export type Product = {
     kicker: string;
@@ -23,7 +23,7 @@ export type Product = {
     title: string;
     description: string;
     business: string;
-    visual: ProductVisual;
+    visual?: ProductVisual;
 };
 
 export type Project = {

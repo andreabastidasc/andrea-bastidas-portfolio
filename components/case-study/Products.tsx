@@ -11,7 +11,9 @@ export function Products({ products }: { products: Product[] }) {
                 {products.map((product, index) => (
                     <li
                         key={product.name}
-                        className="grid gap-6 border-t border-line py-8 sm:py-12 lg:grid-cols-[2fr_3fr] lg:gap-12"
+                        className={`grid gap-6 border-t border-line py-8 sm:py-12 lg:gap-12 ${
+                            product.visual ? "lg:grid-cols-[2fr_3fr]" : "max-w-[720px]"
+                        }`}
                     >
                         <div className="flex min-w-0 flex-col gap-3">
                             <p className="font-mono text-xs text-accent uppercase">
@@ -21,10 +23,10 @@ export function Products({ products }: { products: Product[] }) {
                                 {product.name}
                             </h3>
                             <p className="text-[17px] font-medium">{product.title}</p>
-                            <p className="text-[15px] text-muted sm:text-base">
+                            <p className="text-justify hyphens-auto text-[15px] text-muted sm:text-base">
                                 {product.description}
                             </p>
-                            <p className="mt-1 border-l-2 border-accent pl-3 text-[15px]">
+                            <p className="mt-1 border-l-2 border-accent pl-3 text-justify hyphens-auto text-[15px]">
                                 <span className="font-mono text-[11px] text-accent uppercase">
                                     Why it matters
                                 </span>
@@ -32,9 +34,11 @@ export function Products({ products }: { products: Product[] }) {
                                 {product.business}
                             </p>
                         </div>
-                        <div className="min-w-0">
-                            <ProductVisual visual={product.visual} />
-                        </div>
+                        {product.visual && (
+                            <div className="min-w-0">
+                                <ProductVisual visual={product.visual} />
+                            </div>
+                        )}
                     </li>
                 ))}
             </ol>

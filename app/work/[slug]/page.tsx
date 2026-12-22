@@ -78,7 +78,9 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
                         </>
                     }
                 >
-                    <p className="text-[17px] sm:text-[19px]">{project.context}</p>
+                    <p className="text-justify hyphens-auto text-[17px] sm:text-[19px]">
+                        {project.context}
+                    </p>
                 </Block>
 
                 {project.challenge && (
@@ -89,7 +91,9 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
                             </>
                         }
                     >
-                        <p className="text-[17px] text-muted sm:text-[19px]">{project.challenge}</p>
+                        <p className="text-justify hyphens-auto text-[17px] text-muted sm:text-[19px]">
+                            {project.challenge}
+                        </p>
                     </Block>
                 )}
 
@@ -212,7 +216,7 @@ function NumberedList({ items }: { items: string[] }) {
                     <span className="w-7 shrink-0 pt-0.5 font-mono text-[13px] text-accent">
                         {String(index + 1).padStart(2, "0")}
                     </span>
-                    <span>{text}</span>
+                    <span className="text-justify hyphens-auto">{text}</span>
                 </li>
             ))}
         </ol>
