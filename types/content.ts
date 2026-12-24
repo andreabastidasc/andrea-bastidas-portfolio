@@ -15,7 +15,16 @@ export type Impact = {
     detail: string;
 };
 
-export type ProductVisual = "intake" | "irrigation" | "mobile" | "impact" | "tracking" | "config";
+export type ProductVisual =
+    | "intake"
+    | "irrigation"
+    | "mobile"
+    | "impact"
+    | "tracking"
+    | "config"
+    | "storefront"
+    | "patient"
+    | "hydration";
 
 export type Product = {
     kicker: string;
@@ -24,6 +33,12 @@ export type Product = {
     description: string;
     business: string;
     visual?: ProductVisual;
+};
+
+export type CardInfo = {
+    tone: "mint" | "orange" | "lime";
+    tags: string;
+    art: "kilimo" | "oracle" | "bowery";
 };
 
 export type Project = {
@@ -44,14 +59,7 @@ export type Project = {
     contributions?: string[];
     flow: FlowStep[];
     impact: Impact[];
-};
-
-export type Job = {
-    years: string;
-    company: string;
-    role: string;
-    about: string;
-    points: string[];
+    card: CardInfo;
 };
 
 export type StackGroup = {

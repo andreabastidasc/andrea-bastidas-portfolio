@@ -3,6 +3,11 @@ import type { Project } from "@/types/content";
 export const projects: Project[] = [
     {
         slug: "kilimo",
+        card: {
+            tone: "mint",
+            tags: "Agtech · AI agents · Web & mobile",
+            art: "kilimo",
+        },
         index: "01",
         company: "Kilimo",
         years: "2023 → now",
@@ -101,6 +106,11 @@ export const projects: Project[] = [
     },
     {
         slug: "oracle",
+        card: {
+            tone: "orange",
+            tags: "Retail · E-commerce · React",
+            art: "oracle",
+        },
         index: "02",
         company: "Oracle",
         years: "2022 → 2023",
@@ -158,6 +168,7 @@ export const projects: Project[] = [
                     "The migration moved feature by feature, so the stores never stopped selling. Each release replaced part of the legacy code with React components that are easier to test, reuse and evolve.",
                 business:
                     "A modern frontend lowers the cost of every change, so new features reach customers sooner.",
+                visual: "storefront",
             },
         ],
         flow: [
@@ -195,63 +206,85 @@ export const projects: Project[] = [
     },
     {
         slug: "bowery-creative",
+        card: { tone: "lime", tags: "Healthcare · IoT · Brands", art: "bowery" },
         index: "03",
         company: "Bowery Creative",
         years: "2021 → 2022",
-        title: "Faster time-to-market for startup MVPs",
+        title: "Digital products for brands, from healthcare to IoT",
         summary:
-            "Helped clients in hospitality, healthcare and e-commerce go from idea to validated product, joining functional definition, quick user validation and continuous delivery.",
-        lead: "Helping clients in hospitality, healthcare and e-commerce go quickly from idea to a validated product.",
-        stack: ["Next.js", "React Native", "Drupal", "WordPress"],
+            "At a software factory, I built web and mobile products for clients in healthcare, hospitality, wellness and IoT, from a patient app with a full clinical history to the app behind a smart hydration sensor.",
+        lead: "At a software factory, every client is a new business to understand. I built web and mobile products for companies in healthcare, hospitality, wellness and IoT, working with product every day.",
+        stack: ["React", "Next.js", "React Native", "WordPress"],
         meta: [
             { label: "Role", value: "Frontend Developer" },
             { label: "Timeline", value: "2021 → 2022" },
             {
-                label: "Team",
-                value: "Small agile teams, working closely with clients · [team size]",
+                label: "Industries",
+                value: "Healthcare, hospitality, wellness, IoT and publishing",
             },
             { label: "Stack", value: "React, Next.js, React Native, Drupal, WordPress" },
         ],
-        screenshots: [
-            { label: "[Screenshot: a client site or MVP you can show publicly]" },
-            { label: "[Screenshot: mobile view]" },
-        ],
         context:
-            "Bowery Creative builds digital products for brands and startups. Each client had different business needs, from hospitality and healthcare to e-commerce, and many needed to launch and validate new ideas fast.",
-        challenge:
-            "[Describe one project in 2–3 sentences: the client’s goal, the deadline or constraint, and what a successful launch looked like.]",
-        contributions: [
-            "Built interfaces and user experiences with React, Next.js and React Native, plus CMS platforms like Drupal and WordPress.",
-            "Built products and MVPs in startup settings, joining functional definition and rapid user validation.",
-            "Shipped through continuous delivery to shorten time-to-market for new initiatives.",
-            "Added testing and automation, and contributed to technical decisions and product prioritization.",
+            "Bowery Creative is a software factory that builds digital products for brands and startups. In the same month, the work could go from a hotel website to the mobile app of a connected device, each with its own users and business goals. In a small team, building the frontend also meant helping shape what the product should be.",
+        role: [
+            "Built web and mobile products for clients in healthcare, hospitality, wellness, IoT and publishing, shaping each solution around how the business works.",
+            "Worked side by side with product every day, so ideas moved from definition to a working product in short cycles.",
+            "Helped clients validate ideas with real users early, before investing in features nobody needed.",
+            "Kept quality high while shipping continuously, with testing and automation in a small, fast-moving team.",
+        ],
+        products: [
+            {
+                kicker: "Healthcare",
+                name: "Patient app",
+                title: "The whole treatment, in the patient's pocket",
+                description:
+                    "For an orthodontics company, a mobile app where patients upload X-rays and scans and keep their complete clinical history, with a dedicated side for doctors to manage medical orders. The company's website was part of the same project.",
+                business:
+                    "Patients and doctors share one place for every study and order, and the brand offers a digital experience on top of the treatment.",
+                visual: "patient",
+            },
+            {
+                kicker: "IoT",
+                name: "Smart hydration",
+                title: "Turning a sensor into a daily habit",
+                description:
+                    "The mobile app for a connected device that clips onto a bottle and measures how much water you drink. The app turns the sensor's data into daily progress, history and reminders.",
+                business:
+                    "The hardware becomes something people use every day, because the app makes the data useful.",
+                visual: "hydration",
+            },
+            {
+                kicker: "Web",
+                name: "Brand sites & stores",
+                title: "Sites shaped around how each business sells",
+                description:
+                    "Websites and online stores for very different businesses: hotels, a global wellness brand, a publisher and a textile retailer, built with React, Next.js and CMS platforms so each team could manage its own content.",
+                business:
+                    "Each client got a site that fits its business and that its own team can keep up to date.",
+            },
         ],
         flow: [
+            { kicker: "Define", title: "With product", detail: "Daily, in a small team" },
             {
-                kicker: "Define",
-                title: "Functional definition",
-                detail: "Goals and scope with the client",
+                kicker: "Build",
+                title: "Web & mobile",
+                detail: "React · Next.js · React Native · CMS",
             },
-            { kicker: "Build", title: "MVP", detail: "React · Next.js · React Native · CMS" },
-            {
-                kicker: "Validate",
-                title: "Quick user validation",
-                detail: "Learn early, adjust fast",
-            },
-            { kicker: "Ship", title: "Continuous delivery", detail: "Frequent, tested releases" },
+            { kicker: "Validate", title: "With users", detail: "Learn early, adjust fast" },
+            { kicker: "Ship", title: "Continuously", detail: "Frequent, tested releases" },
         ],
         impact: [
             {
                 headline: "Faster launches",
-                detail: "MVPs and continuous delivery sped up time-to-market for new initiatives.",
+                detail: "Products that reached real users quickly, in short cycles.",
             },
             {
-                headline: "Fit to each business",
-                detail: "Solutions adapted to very different industries and needs.",
+                headline: "Built to fit each business",
+                detail: "From healthcare and IoT to hospitality, each solution shaped around its client.",
             },
             {
-                headline: "[Your metric]",
-                detail: "[e.g. MVPs launched, weeks from kickoff to launch]",
+                headline: "Product and tech in sync",
+                detail: "Daily collaboration with product in a small team.",
             },
         ],
     },

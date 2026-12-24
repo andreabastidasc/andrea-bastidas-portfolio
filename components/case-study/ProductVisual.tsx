@@ -1,11 +1,14 @@
 import type { ProductVisual as Visual } from "@/types/content";
 import {
     ConfigFormMock,
+    HydrationAppMock,
     ImpactTrackerMock,
     IntakeDemo,
     IrrigationDashboardMock,
     OrderTrackingMock,
+    PatientAppMock,
     PhoneMockup,
+    StorefrontMock,
 } from "./mocks";
 
 const visuals: Record<Visual, () => React.JSX.Element> = {
@@ -15,6 +18,9 @@ const visuals: Record<Visual, () => React.JSX.Element> = {
     impact: ImpactTrackerMock,
     tracking: OrderTrackingMock,
     config: ConfigFormMock,
+    storefront: StorefrontMock,
+    patient: PatientAppMock,
+    hydration: HydrationAppMock,
 };
 
 export function ProductVisual({ visual }: { visual: Visual }) {
