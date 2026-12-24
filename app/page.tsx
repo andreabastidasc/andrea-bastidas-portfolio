@@ -1,4 +1,4 @@
-import { About } from "@/components/sections/About";
+import { About } from "@/components/sections/about/About";
 import { Contact } from "@/components/sections/Contact";
 import { Hero } from "@/components/sections/hero/Hero";
 import { SelectedWork } from "@/components/sections/work/SelectedWork";
@@ -12,9 +12,9 @@ export default function Home() {
             <Hero />
             <Ticker />
             <Statement />
+            <About />
             <SelectedWork />
             <Stack />
-            <About />
             <Contact />
         </main>
     );

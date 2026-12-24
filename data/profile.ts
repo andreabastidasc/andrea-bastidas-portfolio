@@ -24,5 +24,3 @@ export const tickerWords = [
     "Docker",
     "AWS",
 ];
-
-export const languages = ["Spanish (native)", "English (C2)", "Portuguese (B2)"];
