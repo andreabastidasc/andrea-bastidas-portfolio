@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { projects } from "@/data/projects";
+import { Reveal } from "../../ui/Reveal";
 import { SectionHeading } from "../../ui/SectionHeading";
 import { ProjectCard } from "./ProjectCard";
 import { useStackProgress } from "./useStackProgress";
@@ -24,7 +25,7 @@ export function SelectedWork() {
     return (
         <section
             id="work"
-            className="page-container flex scroll-mt-6 flex-col gap-8 pt-10 pb-16 sm:gap-12 sm:pt-24 sm:pb-24"
+            className="page-container flex scroll-mt-6 flex-col gap-8 pt-32 pb-32 sm:gap-12 sm:pt-48 sm:pb-52"
         >
             <SectionHeading>
                 My <em>journey</em>
@@ -37,7 +38,9 @@ export function SelectedWork() {
                         style={{ top: `calc(12svh + ${index * 14}px)` }}
                         className="sticky h-[min(76svh,640px)] motion-reduce:static"
                     >
-                        <ProjectCard project={project} style={coveredStyle(index, active)} />
+                        <Reveal variant="card" className="h-full">
+                            <ProjectCard project={project} style={coveredStyle(index, active)} />
+                        </Reveal>
                     </li>
                 ))}
             </ul>
