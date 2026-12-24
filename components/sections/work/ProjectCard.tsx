@@ -52,9 +52,9 @@ export function ProjectCard({ project, style }: ProjectCardProps) {
                     <p className="font-mono text-[11px] tracking-[0.04em] uppercase opacity-70 sm:text-xs">
                         {project.card.tags}
                     </p>
-                    <span className="mt-1 inline-flex w-fit items-center gap-2 rounded-full bg-[#121712] px-4 py-2 font-mono text-xs font-medium tracking-[0.06em] text-white uppercase">
+                    <span className="mt-3 inline-flex w-fit items-center gap-3 rounded-full bg-[#121712] px-6 py-3.5 font-mono text-sm font-semibold tracking-[0.06em] text-white uppercase transition-transform duration-300 group-hover:scale-[1.04] sm:px-8 sm:py-4 sm:text-base">
                         See more
-                        <span className="transition-transform duration-300 group-hover:translate-x-1">
+                        <span className="text-lg leading-none transition-transform duration-300 group-hover:translate-x-1 sm:text-xl">
                             →
                         </span>
                     </span>
