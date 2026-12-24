@@ -48,7 +48,7 @@ export function Statement() {
         <section
             ref={ref}
             aria-label="What I do"
-            className="relative mb-16 h-[260svh] pt-[15svh] lg:pt-[22vh] motion-reduce:h-auto sm:mb-20 lg:mb-28 lg:h-[300vh]"
+            className="relative mb-[15svh] h-[260svh] pt-[15svh] lg:pt-[22vh] motion-reduce:h-auto lg:mb-[20vh] lg:h-[300vh]"
         >
             <div className="sticky top-[30svh] py-6 motion-reduce:static motion-reduce:py-16 lg:top-[38vh] lg:motion-reduce:py-24">
                 <p className="page-container text-center font-serif text-[clamp(30px,4.8vw,72px)] leading-[1.15] tracking-[-0.025em]">
