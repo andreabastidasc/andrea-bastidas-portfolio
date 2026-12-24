@@ -3,6 +3,7 @@ import Script from "next/script";
 import { Instrument_Serif, Inter, JetBrains_Mono } from "next/font/google";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
+import { PageTransition } from "@/components/transition/PageTransition";
 import { themeScript } from "@/lib/theme";
 import "./globals.css";
 
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     return (
         <html
             lang="en"
+            data-scroll-behavior="smooth"
             suppressHydrationWarning
             className={`${instrumentSerif.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
         >
@@ -40,9 +42,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 <Script id="theme" strategy="beforeInteractive">
                     {themeScript}
                 </Script>
-                <Header />
-                <div className="flex-1">{children}</div>
-                <Footer />
+                <PageTransition>
+                    <Header />
+                    <div className="flex-1">{children}</div>
+                    <Footer />
+                </PageTransition>
             </body>
         </html>
     );

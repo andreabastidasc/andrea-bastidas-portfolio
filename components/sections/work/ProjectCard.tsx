@@ -1,4 +1,7 @@
-import Link from "next/link";
+"use client";
+
+import type { MouseEvent } from "react";
+import { usePageTransition } from "../../transition/PageTransition";
 import type { Project } from "@/types/content";
 import { CardArt } from "./CardArt";
 
@@ -14,9 +17,19 @@ type ProjectCardProps = {
 };
 
 export function ProjectCard({ project, style }: ProjectCardProps) {
+    const go = usePageTransition();
+    const href = `/work/${project.slug}`;
+
+    function open(event: MouseEvent<HTMLAnchorElement>) {
+        if (event.metaKey || event.ctrlKey) return;
+        const rect = event.currentTarget.getBoundingClientRect();
+        if (go(href, `var(--${project.card.tone})`, { kind: "rect", rect })) event.preventDefault();
+    }
+
     return (
-        <Link
-            href={`/work/${project.slug}`}
+        <a
+            href={href}
+            onClick={open}
             style={style}
             className={`group block h-full origin-top rounded-[28px] p-5 shadow-[0_30px_60px_-30px_rgba(0,0,0,0.6)] outline-offset-4 will-change-transform motion-reduce:transform-none! motion-reduce:filter-none! sm:p-7 ${tones[project.card.tone]}`}
         >
@@ -47,6 +60,6 @@ export function ProjectCard({ project, style }: ProjectCardProps) {
                     </span>
                 </div>
             </div>
-        </Link>
+        </a>
     );
 }

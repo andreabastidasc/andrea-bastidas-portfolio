@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { Block } from "@/components/case-study/Block";
+import { NextProject } from "@/components/case-study/NextProject";
 import { Products } from "@/components/case-study/Products";
 import { Screenshot } from "@/components/case-study/Screenshot";
 import { getNextProject, getProject, projects } from "@/data/projects";
@@ -23,14 +25,22 @@ export async function generateMetadata({ params }: CaseStudyProps): Promise<Meta
         : {};
 }
 
-export default async function CaseStudyPage({ params }: CaseStudyProps) {
+export default function CaseStudyPage({ params }: CaseStudyProps) {
+    return (
+        <Suspense fallback={<main className="min-h-svh" />}>
+            <CaseStudy params={params} />
+        </Suspense>
+    );
+}
+
+async function CaseStudy({ params }: CaseStudyProps) {
     const { slug } = await params;
     const project = getProject(slug);
     if (!project) notFound();
     const next = getNextProject(slug);
 
     return (
-        <main>
+        <main key={slug}>
             <section className="page-container flex flex-col gap-5 pt-8 pb-8 sm:gap-7 sm:pt-16 sm:pb-12">
                 <Link
                     href="/#work"
@@ -183,23 +193,12 @@ export default async function CaseStudyPage({ params }: CaseStudyProps) {
             </section>
 
             <section className="mt-16 border-t border-ink sm:mt-24">
-                <Link
-                    href={`/work/${next.slug}`}
-                    className="group page-container block pt-10 pb-12 sm:pt-14 sm:pb-18"
-                >
-                    <p className="mb-3 font-mono text-xs text-muted uppercase sm:text-[13px]">
-                        Next project · {next.company}
-                    </p>
-                    <p className="font-serif text-[clamp(30px,5vw,64px)] leading-[1.05] tracking-[-0.02em]">
-                        {next.title}{" "}
-                        <span
-                            aria-hidden="true"
-                            className="inline-block text-accent transition-transform duration-300 group-hover:translate-x-2"
-                        >
-                            →
-                        </span>
-                    </p>
-                </Link>
+                <NextProject
+                    slug={next.slug}
+                    company={next.company}
+                    title={next.title}
+                    tone={next.card.tone}
+                />
             </section>
         </main>
     );

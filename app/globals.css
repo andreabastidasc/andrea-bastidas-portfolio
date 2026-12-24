@@ -233,3 +233,55 @@ body {
         scroll-behavior: auto;
     }
 }
+
+@keyframes pendulum {
+    0%,
+    100% {
+        rotate: -5deg;
+    }
+    50% {
+        rotate: 5deg;
+    }
+}
+@keyframes curtain-open {
+    from {
+        clip-path: circle(0% at var(--x) var(--y));
+    }
+    to {
+        clip-path: circle(150% at var(--x) var(--y));
+    }
+}
+@keyframes curtain-close {
+    from {
+        clip-path: circle(150% at 50% 50%);
+        opacity: 1;
+    }
+    to {
+        clip-path: circle(0% at 50% 50%);
+        opacity: 1;
+    }
+}
+@keyframes card-open {
+    from {
+        clip-path: inset(var(--t) var(--r) var(--b) var(--l) round 28px);
+    }
+    to {
+        clip-path: inset(0 0 0 0 round 0);
+    }
+}
+@keyframes circle-grow {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+@keyframes circle-shrink {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(0);
+    }
+}
