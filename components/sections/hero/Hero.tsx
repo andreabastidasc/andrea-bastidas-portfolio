@@ -3,7 +3,7 @@ import { HeroHeadline, HeroDice, IntroCurtain } from ".";
 
 export function Hero() {
     return (
-        <section className="page-container flex min-h-[calc(100svh-77px)] flex-col items-center justify-between gap-5 pt-6 pb-5 sm:min-h-[calc(100svh-85px)] sm:gap-12 sm:pt-12 sm:pb-12 lg:min-h-[calc(100svh-81px)] lg:flex-row lg:justify-center lg:pb-16">
+        <section className="page-container flex min-h-[calc(100svh-77px)] flex-col items-center justify-between gap-5 pt-6 pb-12 sm:min-h-[calc(100svh-85px)] sm:gap-12 sm:pt-12 sm:pb-20 lg:min-h-[calc(100svh-81px)] lg:flex-row lg:justify-center lg:pb-24">
             <IntroCurtain />
             <div className="flex w-full min-w-0 flex-col gap-4 sm:gap-8 lg:w-auto lg:flex-[1_1_560px]">
                 <p className="flex flex-col gap-2 font-mono font-medium tracking-[0.04em] uppercase">
