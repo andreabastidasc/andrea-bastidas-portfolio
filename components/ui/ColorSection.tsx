@@ -5,6 +5,7 @@ import { type ReactNode, useEffect, useRef } from "react";
 const tones = {
     lime: "[--ink:#121712] [--muted:#3d4a2c] [--accent:#0f6e49] [--line:rgba(18,23,18,0.16)] [--card:rgba(255,255,255,0.3)] bg-[var(--lime)]",
     ink: "[--ink:#eef4ef] [--muted:#9aa69f] [--accent:#4fe3a1] [--line:rgba(238,244,239,0.12)] [--card:rgba(238,244,239,0.04)] bg-[#121712] dark:bg-[#1a241e]",
+    cream: "[--ink:#121712] [--muted:#5b5a4c] [--accent:#0f6e49] [--line:rgba(18,23,18,0.14)] [--card:rgba(255,255,255,0.4)] bg-[#f8f4e8] dark:bg-[#efe9d8]",
     orange: "[--ink:#121712] [--muted:#4a2616] [--accent:#fff4ea] [--line:rgba(18,23,18,0.18)] [--card:rgba(255,255,255,0.2)] bg-[var(--orange)]",
 };
 
