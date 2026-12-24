@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { site } from "@/data/site";
 import { ColorSection } from "../ui/ColorSection";
 import { Reveal } from "../ui/Reveal";
@@ -38,6 +39,9 @@ export function Contact() {
                             {link.label} ↗
                         </a>
                     ))}
+                    <Link href="/moka" className="link-underline w-fit hover:text-accent">
+                        Meet Moka →
+                    </Link>
                 </Reveal>
             </div>
         </ColorSection>
