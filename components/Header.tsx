@@ -8,12 +8,17 @@ export function Header() {
     return (
         <header id="top" className="relative border-b border-line">
             <div className="page-container flex items-center justify-between gap-6 py-4 sm:py-5">
-                <Link href="/" className="font-serif text-[22px] leading-none sm:text-[26px]">
-                    {site.name}
+                <Link
+                    href="/"
+                    aria-label={`${site.name}, home`}
+                    className="font-serif text-[24px] leading-none sm:text-[26px]"
+                >
+                    <span className="sm:hidden">Andre</span>
+                    <span className="hidden sm:inline">{site.name}</span>
                     <span className="text-accent">.</span>
                 </Link>
 
-                <nav aria-label="Main" className="hidden gap-x-7 text-sm lg:flex">
+                <nav aria-label="Main" className="hidden gap-x-7 font-serif text-xl leading-none lg:flex">
                     {navigation.map((item) => (
                         <Link
                             key={item.href}
