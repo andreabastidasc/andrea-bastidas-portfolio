@@ -1,9 +1,9 @@
 import type { ReactNode } from "react";
 
 const tones = {
-    mint: "bg-accent text-paper",
-    orange: "bg-[#ff5b2e] text-[#121712]",
-    lime: "bg-[#d9f75c] text-[#121712]",
+    mint: "bg-[var(--mint)] text-[var(--on-mint)]",
+    orange: "bg-[var(--orange)] text-[#121712]",
+    lime: "bg-[var(--lime)] text-[#121712]",
     outline: "border-[0.06em] border-ink",
 };
 
