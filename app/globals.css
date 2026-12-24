@@ -3,25 +3,25 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-    --paper: #f5f2eb;
-    --ink: #161616;
-    --muted: #5c5952;
-    --line: #d9d4c7;
-    --card: #ede8dd;
-    --leaf: #cfe6d2;
-    --accent: #2d3fe0;
+    --paper: #f5f7f2;
+    --ink: #121712;
+    --muted: #56605a;
+    --line: #d6ded8;
+    --card: #e9efea;
+    --leaf: #d3f0e0;
+    --accent: #118a5b;
     --alert: #b42318;
     color-scheme: light;
 }
 
 .dark {
-    --paper: #121211;
-    --ink: #f2efe8;
-    --muted: #a6a399;
-    --line: #2e2d2a;
-    --card: #1a1a18;
-    --leaf: #2e4a37;
-    --accent: #8e9bff;
+    --paper: #0e1310;
+    --ink: #eef4ef;
+    --muted: #9aa69f;
+    --line: #26302b;
+    --card: #151c18;
+    --leaf: #1d3d2d;
+    --accent: #4fe3a1;
     --alert: #ff8f80;
     color-scheme: dark;
 }
@@ -50,6 +50,19 @@
     --animate-roll: roll 4.6s ease-in-out infinite;
     --animate-ticker: ticker 38s linear infinite;
     --animate-intake: intake 8s ease-in-out infinite;
+    --animate-rise: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    --animate-spin-slow: spin 18s linear infinite;
+
+    @keyframes rise {
+        from {
+            opacity: 0;
+            transform: translateY(28px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
 
     @keyframes intake {
         0%,
