@@ -1,4 +1,7 @@
 import { site } from "@/data/site";
+import { ColorSection } from "../ui/ColorSection";
+import { Reveal } from "../ui/Reveal";
+import { RevealTitle } from "../ui/RevealTitle";
 
 const externalLinks = [
     { href: site.links.linkedin, label: "LinkedIn" },
@@ -8,12 +11,15 @@ const externalLinks = [
 
 export function Contact() {
     return (
-        <section id="contact" className="scroll-mt-6 border-t border-ink">
+        <ColorSection id="contact" tone="orange" shape="circle">
             <div className="page-container flex flex-col gap-6 py-10 sm:gap-9 sm:pt-24 sm:pb-18">
-                <h2 className="font-serif text-[clamp(44px,11vw,132px)] leading-[0.92] tracking-[-0.03em]">
+                <RevealTitle className="font-serif text-[clamp(44px,11vw,132px)] leading-[0.92] tracking-[-0.03em]">
                     Let’s build <em className="text-accent">something</em> together.
-                </h2>
-                <div className="flex flex-col gap-4 text-lg sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-10">
+                </RevealTitle>
+                <Reveal
+                    delay={200}
+                    className="flex flex-col gap-4 text-lg sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-10"
+                >
                     <a
                         href={`mailto:${site.email}`}
                         className="link-underline w-fit font-serif text-[clamp(22px,2.4vw,30px)] break-all hover:text-accent"
@@ -31,8 +37,8 @@ export function Contact() {
                             {link.label} ↗
                         </a>
                     ))}
-                </div>
+                </Reveal>
             </div>
-        </section>
+        </ColorSection>
     );
 }
