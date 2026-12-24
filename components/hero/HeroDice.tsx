@@ -23,27 +23,22 @@ const dice = [
 ];
 
 export function HeroDice() {
-    const { 
-        values, 
-        rolling, 
-        rolls, 
-        fact, 
-        doubles, 
-        roll 
-    } = useDiceRoll([5, 3], funFacts.length);
+    const { values, rolling, rolls, fact, doubles, roll } = useDiceRoll([5, 3], funFacts.length);
 
     return (
-        <div className="flex w-full max-w-[560px] min-w-0 flex-col items-center gap-12 lg:flex-[1_1_480px]">
+        <div className="flex w-full max-w-[560px] min-w-0 flex-col items-center gap-4 sm:gap-12 lg:flex-[1_1_480px]">
             <style>{diceStyles}</style>
             <div
-                className="flex w-full items-start justify-center gap-[17%] pt-6 pb-[4%]"
-                style={{ "--s": "min(140px, 25vw)" } as React.CSSProperties}
+                className="flex w-full items-start justify-center gap-[17%] pt-2 pb-[4%] sm:pt-6"
+                style={{ "--s": "min(140px, 25vw, 14svh)" } as React.CSSProperties}
             >
                 {dice.map((die, index) => (
                     <div key={index} className={`relative ${die.offset}`}>
                         <span
                             aria-hidden="true"
-                            style={{ animationDelay: `${die.delay}s, ${die.delay + 1.1 + die.phase}s` }}
+                            style={{
+                                animationDelay: `${die.delay}s, ${die.delay + 1.1 + die.phase}s`,
+                            }}
                             className="dice-shadow absolute -bottom-[14%] left-[8%] h-[14%] w-[84%] rounded-[50%] bg-black/25 blur-md dark:bg-black/60"
                         />
                         <div
@@ -73,7 +68,7 @@ export function HeroDice() {
                 ))}
             </div>
 
-            <div className="flex min-h-36 flex-col items-center gap-4 text-center">
+            <div className="flex min-h-28 flex-col items-center gap-3 sm:min-h-36 sm:gap-4 text-center">
                 <button
                     type="button"
                     onClick={roll}
@@ -103,7 +98,7 @@ export function HeroDice() {
                 </button>
                 <p
                     aria-live="polite"
-                    className="max-w-[380px] font-serif text-2xl leading-tight text-ink sm:text-[28px]"
+                    className="max-w-[380px] font-serif text-xl leading-tight text-ink sm:text-[28px]"
                 >
                     {rolls === 0 ? (
                         "Roll for a fun fact about me."
