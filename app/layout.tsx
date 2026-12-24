@@ -25,7 +25,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-    title: "Andrea Bastidas | Fullstack Developer",
+    title: "Andrea Bastidas | Senior Full-Stack Developer",
     description:
         "Fullstack developer in Buenos Aires turning product goals into shipped web, mobile and AI features.",
 };

@@ -11,7 +11,7 @@ export function Hero() {
                         {site.name}
                     </span>
                     <span className="text-sm text-accent sm:text-base">
-                        Full-stack developer · Frontend lead
+                        Senior full-stack developer
                     </span>
                 </p>
                 <HeroHeadline />

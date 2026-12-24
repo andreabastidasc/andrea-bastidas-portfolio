@@ -1,6 +1,6 @@
 export const site = {
     name: "Andrea Bastidas",
-    role: "Fullstack Developer",
+    role: "Senior Full-Stack Developer",
     location: "Buenos Aires",
     timeZone: "America/Argentina/Buenos_Aires",
     email: "andrea.bcolina@gmail.com",
