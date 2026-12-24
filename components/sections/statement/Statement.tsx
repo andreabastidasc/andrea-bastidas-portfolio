@@ -23,7 +23,7 @@ const beats: ReactNode[] = [
         <Pill tone="lime" rotate={-1.5}>
             create
         </Pill>{" "}
-        products
+        things
     </>,
     <>
         <Pill tone="outline" rotate={1.5}>
