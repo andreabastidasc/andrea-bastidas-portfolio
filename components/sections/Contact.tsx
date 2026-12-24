@@ -13,8 +13,9 @@ export function Contact() {
     return (
         <ColorSection id="contact" tone="orange" shape="circle">
             <div className="page-container flex flex-col gap-6 py-10 sm:gap-9 sm:pt-24 sm:pb-18">
-                <RevealTitle className="font-serif text-[clamp(44px,11vw,132px)] leading-[0.92] tracking-[-0.03em]">
-                    Let’s build <em className="text-accent">something</em> together.
+                <RevealTitle className="font-serif text-[clamp(44px,11vw,132px)] leading-[1.02] tracking-[-0.02em]">
+                    Building something great?{" "}
+                    <em className="text-accent block">I’d love to help.</em>
                 </RevealTitle>
                 <Reveal
                     delay={200}

@@ -111,7 +111,7 @@ export function HeroDice() {
                                 href="#contact"
                                 className="text-accent italic underline decoration-1 underline-offset-4"
                             >
-                                Let’s build something together.
+                                Let’s build something great.
                             </a>
                         </>
                     ) : (
