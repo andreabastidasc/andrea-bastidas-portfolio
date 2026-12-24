@@ -61,8 +61,3 @@ export type Project = {
     impact: Impact[];
     card: CardInfo;
 };
-
-export type StackGroup = {
-    group: string;
-    items: string;
-};

@@ -1,14 +1,3 @@
-import type { StackGroup } from "@/types/content";
-
-export const stack: StackGroup[] = [
-    { group: "Languages", items: "TypeScript, JavaScript, Python" },
-    { group: "Frontend", items: "React, Next.js, Angular, Vue, React Native" },
-    { group: "Backend", items: "Django, FastAPI, PostgreSQL, MySQL" },
-    { group: "AI & Automation", items: "Azure OpenAI, LangChain, multi-agent architectures" },
-    { group: "Cloud & DevOps", items: "Docker, CI/CD, AWS, Azure" },
-    { group: "Testing", items: "Jest, React Testing Library, Cypress" },
-];
-
 export const tickerWords = [
     "TypeScript",
     "React",
