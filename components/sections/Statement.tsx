@@ -41,16 +41,16 @@ function stateFor(index: number, active: number): BeatState {
 export function Statement() {
     const ref = useRef<HTMLElement>(null);
     const progress = useScrollProgress(ref);
-    const active = Math.min(beats.length, Math.floor(progress * (beats.length + 0.6)) + 1);
+    const active = Math.min(beats.length, Math.floor(progress * (beats.length + 0.6) + 0.4));
 
     return (
         <section
             ref={ref}
             aria-label="What I do"
-            className="relative h-[170svh] motion-reduce:h-auto lg:h-[200vh]"
+            className="relative h-[260svh] motion-reduce:h-auto lg:h-[300vh]"
         >
-            <div className="sticky top-[15svh] flex h-[70svh] items-center motion-reduce:static motion-reduce:h-auto motion-reduce:py-16 lg:top-0 lg:h-screen lg:motion-reduce:py-24">
-                <p className="page-container text-center font-serif text-[clamp(32px,4.8vw,72px)] leading-[1.15] tracking-[-0.025em]">
+            <div className="sticky top-[20svh] flex h-[60svh] items-center motion-reduce:static motion-reduce:h-auto motion-reduce:py-16 lg:top-0 lg:h-screen lg:motion-reduce:py-24">
+                <p className="page-container text-center font-serif text-[clamp(30px,4.8vw,72px)] leading-[1.15] tracking-[-0.025em]">
                     {beats.map((beat, index) => (
                         <span key={index}>
                             <Beat state={stateFor(index, active)}>{beat}</Beat>{" "}
