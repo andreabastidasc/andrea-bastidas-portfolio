@@ -5,7 +5,7 @@ export function Stack() {
     return (
         <section id="stack" className="scroll-mt-6 border-y border-line bg-card">
             <div className="page-container flex flex-col gap-6 py-10 sm:gap-10 sm:py-22">
-                <SectionHeading index="04" label="Stack">
+                <SectionHeading>
                     The <em>toolbox</em>
                 </SectionHeading>
 

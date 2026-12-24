@@ -13,7 +13,6 @@ export const site = {
 
 export const navigation = [
     { href: "/#work", label: "Work" },
-    { href: "/#experience", label: "Experience" },
     { href: "/#stack", label: "Stack" },
     { href: "/#about", label: "About" },
     { href: "/#contact", label: "Contact" },

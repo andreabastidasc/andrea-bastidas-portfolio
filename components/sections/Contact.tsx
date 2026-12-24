@@ -10,7 +10,6 @@ export function Contact() {
     return (
         <section id="contact" className="scroll-mt-6 border-t border-ink">
             <div className="page-container flex flex-col gap-6 py-10 sm:gap-9 sm:pt-24 sm:pb-18">
-                <p className="font-mono text-[13px] text-muted">(06) CONTACT</p>
                 <h2 className="font-serif text-[clamp(44px,11vw,132px)] leading-[0.92] tracking-[-0.03em]">
                     Let’s build <em className="text-accent">something</em> together.
                 </h2>
