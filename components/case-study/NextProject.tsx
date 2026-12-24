@@ -50,8 +50,11 @@ export function NextProject({ slug, company, title, tone }: NextProjectProps) {
 
             <span
                 aria-hidden="true"
-                className="flex w-32 shrink-0 justify-center self-end sm:mr-[6%] sm:self-start sm:w-40"
+                className="relative flex w-32 shrink-0 justify-center self-end sm:mr-[6%] sm:self-start sm:w-40"
             >
+                <span className="absolute top-3 right-[calc(50%+14px)] font-mono text-[11px] font-medium tracking-[0.08em] whitespace-nowrap text-muted uppercase transition-colors group-hover:text-accent sm:top-4 sm:text-xs">
+                    Click me ↘
+                </span>
                 <span className="flex origin-top animate-[pendulum_3.6s_ease-in-out_infinite] flex-col items-center motion-reduce:animate-none">
                     <span className="h-20 w-px bg-ink sm:h-36" />
                     <span className="z-10 size-2 -translate-y-1 rounded-full bg-ink" />
