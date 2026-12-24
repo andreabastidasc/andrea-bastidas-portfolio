@@ -40,8 +40,8 @@ function stateFor(index: number, active: number): BeatState {
 
 export function Statement() {
     const ref = useRef<HTMLElement>(null);
-    const progress = useScrollProgress(ref);
-    const active = Math.min(beats.length, Math.floor(progress * (beats.length + 0.6) + 0.4));
+    const progress = useScrollProgress(ref, 0.6);
+    const active = Math.min(beats.length, Math.floor(progress * (beats.length + 0.6) + 0.7));
 
     return (
         <section

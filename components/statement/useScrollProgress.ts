@@ -2,7 +2,7 @@
 
 import { type RefObject, useEffect, useState } from "react";
 
-export function useScrollProgress(ref: RefObject<HTMLElement | null>) {
+export function useScrollProgress(ref: RefObject<HTMLElement | null>, start = 0) {
     const [progress, setProgress] = useState(0);
 
     useEffect(() => {
@@ -13,8 +13,9 @@ export function useScrollProgress(ref: RefObject<HTMLElement | null>) {
             const element = ref.current;
             if (!element) return;
             const rect = element.getBoundingClientRect();
-            const distance = rect.height - window.innerHeight;
-            const value = distance > 0 ? -rect.top / distance : 1;
+            const lead = window.innerHeight * start;
+            const distance = rect.height - window.innerHeight + lead;
+            const value = distance > 0 ? (lead - rect.top) / distance : 1;
             setProgress(Math.min(1, Math.max(0, value)));
         };
 
@@ -30,7 +31,7 @@ export function useScrollProgress(ref: RefObject<HTMLElement | null>) {
             window.removeEventListener("scroll", onScroll);
             window.removeEventListener("resize", onScroll);
         };
-    }, [ref]);
+    }, [ref, start]);
 
     return progress;
 }
