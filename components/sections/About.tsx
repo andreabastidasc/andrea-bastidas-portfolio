@@ -1,4 +1,4 @@
-import { education, languages } from "@/data/profile";
+import { languages } from "@/data/profile";
 
 export function About() {
     return (
@@ -7,22 +7,33 @@ export function About() {
             className="page-container flex scroll-mt-6 flex-col gap-6 py-10 sm:gap-12 sm:py-24 lg:flex-row"
         >
             <div className="flex min-w-0 flex-col gap-4 lg:flex-[1_1_340px]">
-                <p className="font-mono text-[13px] text-muted">(05) ABOUT</p>
                 <h2 className="font-serif text-[clamp(34px,8vw,64px)] leading-none tracking-[-0.02em]">
-                    Product-minded, <em className="text-accent">detail-driven.</em>
+                    Nice to <em className="text-accent">meet you.</em>
                 </h2>
             </div>
 
             <div className="flex min-w-0 flex-col gap-8 lg:flex-[2_1_520px]">
-                <p className="text-[17px] leading-normal sm:text-[21px]">
-                    I care about why a feature exists before how it’s built. I work closely with
-                    design and business to define what matters, then own it end to end: interface,
-                    services, cloud and tests, so it reaches users reliably. Lately, that means
-                    turning LLMs and multi-agent systems into features people use every day.
-                </p>
+                <div className="flex flex-col gap-5 text-[17px] leading-normal sm:text-[21px]">
+                    <p>
+                        I’m Andrea! I started out as a web development tutor, then moved into
+                        frontend at an agency and a software factory, and later took on the whole
+                        stack. For more than five years I’ve built products for teams in{" "}
+                        <span className="text-accent">agtech, e-commerce, healthcare and AI</span>,
+                        working with clients across Latin America and beyond.
+                    </p>
+                    <p>
+                        Product still shapes how I build. Before writing a line of code, I want to
+                        know who it’s for and what it changes for the business. I love small teams
+                        where I can sit in product meetings, help shape the plan and then build it
+                        end to end, from the interface to the AI agents behind it.
+                    </p>
+                    <p className="text-muted">
+                        Away from the screen, you’ll usually find me with a coffee, a board game and
+                        Moka, my dog, supervising.
+                    </p>
+                </div>
 
-                <div className="grid gap-8 border-t border-line pt-6 sm:grid-cols-2">
-                    <InfoList title="Education" items={education} />
+                <div className="border-t border-line pt-6">
                     <InfoList title="Languages" items={languages} />
                 </div>
             </div>

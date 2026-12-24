@@ -25,6 +25,4 @@ export const tickerWords = [
     "AWS",
 ];
 
-export const education = ["Degree in Software Development"];
-
 export const languages = ["Spanish (native)", "English (C2)", "Portuguese (B2)"];
