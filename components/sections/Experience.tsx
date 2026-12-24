@@ -1,5 +1,5 @@
 import { earlierExperience, jobs } from "@/data/experience";
-import { SectionHeading } from "../SectionHeading";
+import { SectionHeading } from "../ui/SectionHeading";
 
 export function Experience() {
     return (

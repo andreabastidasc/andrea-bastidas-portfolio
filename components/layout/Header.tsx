@@ -18,7 +18,10 @@ export function Header() {
                     <span className="text-accent">.</span>
                 </Link>
 
-                <nav aria-label="Main" className="hidden gap-x-7 font-serif text-xl leading-none lg:flex">
+                <nav
+                    aria-label="Main"
+                    className="hidden gap-x-7 font-serif text-xl leading-none lg:flex"
+                >
                     {navigation.map((item) => (
                         <Link
                             key={item.href}

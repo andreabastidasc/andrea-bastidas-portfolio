@@ -1,5 +1,5 @@
 import { site } from "@/data/site";
-import { HeroHeadline, HeroDice, IntroCurtain } from "../hero";
+import { HeroHeadline, HeroDice, IntroCurtain } from ".";
 
 export function Hero() {
     return (

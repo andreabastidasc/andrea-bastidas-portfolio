@@ -1,6 +1,6 @@
 import { Fragment } from "react";
 import { tickerWords } from "@/data/profile";
-import { AsteriskIcon } from "../icons";
+import { AsteriskIcon } from "../ui/icons";
 
 export function Ticker() {
     const words = [...tickerWords, ...tickerWords];

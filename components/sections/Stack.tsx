@@ -1,5 +1,5 @@
 import { stack } from "@/data/profile";
-import { SectionHeading } from "../SectionHeading";
+import { SectionHeading } from "../ui/SectionHeading";
 
 export function Stack() {
     return (

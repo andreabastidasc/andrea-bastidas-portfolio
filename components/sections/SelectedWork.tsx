@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { projects } from "@/data/projects";
-import { SectionHeading } from "../SectionHeading";
+import { SectionHeading } from "../ui/SectionHeading";
 
 export function SelectedWork() {
     return (

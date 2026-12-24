@@ -1,7 +1,8 @@
 "use client";
 
 import { type ReactNode, useRef } from "react";
-import { Beat, type BeatState, Pill, useScrollProgress } from "../statement";
+import { useScrollProgress } from "@/hooks/useScrollProgress";
+import { Beat, type BeatState, Pill } from ".";
 
 const beats: ReactNode[] = [
     <>

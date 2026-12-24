@@ -6,7 +6,7 @@ import {
     IrrigationDashboardMock,
     OrderTrackingMock,
     PhoneMockup,
-} from "../mocks";
+} from "./mocks";
 
 const visuals: Record<Visual, () => React.JSX.Element> = {
     intake: IntakeDemo,

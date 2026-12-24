@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { navigation, site } from "@/data/site";
 import { Clock } from "./Clock";
-import { CloseIcon, MenuIcon } from "./icons";
+import { CloseIcon, MenuIcon } from "../ui/icons";
 
 export function MobileMenu() {
     const [open, setOpen] = useState(false);
